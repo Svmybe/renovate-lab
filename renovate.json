@@ -1,0 +1,9 @@
+{
+  "extends": ["config:recommended"],
+  "labels": ["dependencies"],
+  "dependencyDashboardApproval": true,
+  "packageRules": [
+    { "matchUpdateTypes": ["minor", "patch"], "automerge": false },
+    { "matchDepTypes": ["devDependencies"], "labels": ["dev-dependencies"] }
+  ]
+}
